@@ -1,7 +1,7 @@
 ---
 title: 2027. évi Csapatnaptár
 description: 2027-es csapatnaptár előrendelési információk
-date: 2026-09-02T12:17:00.000+02:00
+date: 2026-12-09T12:17:00.000+02:00
 author: Farkas Tóbiás
 ---
 
