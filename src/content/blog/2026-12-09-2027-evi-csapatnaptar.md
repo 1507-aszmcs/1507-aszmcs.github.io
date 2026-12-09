@@ -13,7 +13,7 @@ A csapatunk a tavalyi év sikerén felbuzdulva idén is készített az év sorá
 
 A naptár a tavalyi évihez hasonlóan fog kinézni, de az idei év fotóival, új idézetekkel, no meg persze az új naptári beosztással. 
 
-Idén viszont nem csak előrendeléses módon lehet naptárat vásárolni, így arra kérünk minden érdeklődőt, hogy töltsék ki az előrendelési google formst!
+Idén viszont csak előrendeléses módon lehet naptárat vásárolni, így arra kérünk minden érdeklődőt, hogy töltsék ki az előrendelési google formst!
  
 Előrendelés: [Link](https://forms.gle/PoF3PiiJAZq8Fyzy8)
 
